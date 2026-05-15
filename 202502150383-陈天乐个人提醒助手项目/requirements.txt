@@ -1,0 +1,18 @@
+# Personal Itinerary Assistant 依赖项
+
+# Python版本要求
+# Python >= 3.7
+
+# GUI框架依赖
+PyQt5 >= 5.15.0
+
+# CUI美化库
+rich >= 13.0.0
+
+# MySQL数据库驱动
+PyMySQL >= 1.0.0
+
+# 如果需要运行测试，可以添加：
+# pytest >= 7.0.0
+# pytest-cov >= 4.0.0
+
